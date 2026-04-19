@@ -1,0 +1,10 @@
+myset={1,2,4,5}
+print(myset)
+myset1={1,9,3,4.5,"hat"}
+print(myset1)
+myset2={1,2,2,3,4}
+print(myset2)
+n1=set([1,2,3])
+print(n1)
+n1.pop()
+print(n1)
